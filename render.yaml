@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: parcelchain
+    env: node
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        sync: false
+      - key: ALCHEMY_POLYGON_AMOY_URL
+        sync: false
+      - key: POLYGON_AMOY_RPC_URL
+        sync: false
+      - key: NEXT_PUBLIC_COMPANY_REGISTRY_ADDRESS
+        sync: false
+      - key: NEXT_PUBLIC_AGENT_REGISTRY_ADDRESS
+        sync: false
+      - key: NEXT_PUBLIC_PARCEL_MANAGER_ADDRESS
+        sync: false
+      - key: NEXT_PUBLIC_CHAIN_ID
+        value: 80002
+      - key: NEXT_PUBLIC_NETWORK_NAME
+        value: Polygon Amoy
+      - key: NEXT_PUBLIC_WALLET_CONNECT_PROJECT_ID
+        sync: false
+
+
